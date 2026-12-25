@@ -5,7 +5,7 @@ theme = "hugo-theme-foliogrid"
 enableRobotsTXT = true
 
 [pagination]
-  pagerSize = 9
+  pagerSize = 8
 
 [taxonomies]
   tag = "tags"
