@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Understanding · Pedagogy Notes</title>
+    <link>http://localhost:1313/tags/understanding/</link>
+    <description>A minimalist, grid-based magazine theme for Hugo.</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <copyright>© 2026 Dipesh Dulal</copyright>
+    <lastBuildDate>Tue, 06 Oct 2026 09:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/understanding/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>6 Facets of Understanding</title>
+      <link>http://localhost:1313/posts/6-facets-of-understanding/</link>
+      <pubDate>Tue, 06 Oct 2026 09:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/6-facets-of-understanding/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;6 Facets of Understanding&lt;/strong&gt; is a framework of non-hierarchical scopes that are suggested by Grant Wiggins and Jay McTighe as criteria of understanding.&lt;/p&gt;&#xA;&lt;p&gt;These facets can both be used in designing the learning activities and developing performance-based assessments:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;  &lt;li&gt;Interpretation&lt;/li&gt;&#xA;  &lt;li&gt;Explanation&lt;/li&gt;&#xA;  &lt;li&gt;Application&lt;/li&gt;&#xA;  &lt;li&gt;Perspective&lt;/li&gt;&#xA;  &lt;li&gt;Self-knowledge&lt;/li&gt;&#xA;  &lt;li&gt;Empathy&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;figure&gt;&#xA;  &lt;img alt=&#34;6 facets of understanding&#34; border=&#34;0&#34; height=&#34;450&#34; width=&#34;450&#34; src=&#34;https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgu6if3VqG4EDr0UQGwsphr5LzpEwLIlVRoY3akQdLS4oiuWiNiRv9kN-W4N9-ZQRBzq3MFTZl4Us9t5uFGiCoAclKGN0ndRWngx_I0zby_TP__mjITfgpmnOe4vL5FVefTywyJ9lIYkmvjiv-oyefNWxGeZT-_PGovCnQDMhN6UZlXY58DfNQEovS7sYBR/s1600/6%20Facets%20of%20Understanding.webp&#34;/&gt;&lt;/figure&gt;&#xA;&lt;figcaption&gt;6 Facets of Understanding&lt;/figcaption&gt;&#xA;&lt;h2&gt;Assessment Ideas Using 6 Facets&lt;/h2&gt;&#xA;&lt;p&gt;&#xA;  Understanding is quite a wider phenomenon than just knowledge acquisition.&#xA;  Hence, considering Assessment as Learning, teachers can use 6 Facets of Understanding&#xA;  in designing the assessment of lessons they facilitate.&#xA;&lt;/p&gt;</description>
+      <category>featured</category>
+      <category>understanding</category>
+      <media:content url="http://localhost:1313/images/6-facets-of-understanding.webp" medium="image" />
+    </item>
+  </channel>
+</rss>

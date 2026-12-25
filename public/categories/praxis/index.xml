@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Praxis · Pedagogy Notes</title>
+    <link>http://localhost:1313/categories/praxis/</link>
+    <description>A minimalist, grid-based magazine theme for Hugo.</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <copyright>© 2026 Dipesh Dulal</copyright>
+    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/praxis/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DEAR - Drop Everything and Read</title>
+      <link>http://localhost:1313/posts/dear-drop-everything-and-read/</link>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/dear-drop-everything-and-read/</guid>
+      <description>In the age of disruption, attention economy, and digital spam bombardment, reading offers therapy for the mental health of young learners.</description>
+      <category>dear</category>
+      <category>reading</category>
+      <category>featured</category>
+      <media:content url="http://localhost:1313/images/drop-everything-and-read.webp" medium="image" />
+    </item>
+    <item>
+      <title>5E Model of Instruction</title>
+      <link>http://localhost:1313/posts/5e-model-of-instruction/</link>
+      <pubDate>Mon, 26 Oct 2026 09:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/5e-model-of-instruction/</guid>
+      <description>&lt;p class=&#34;box&#34;&gt;Based on the principles of Inquiry-based learning, 5E Model of Instruction has been lauded all over the world. The gradual and spontaneous transition of learning from engagement and exploration, through explanation and elaboration, to evaluation should be planned meticulously for sustained learning.&lt;/p&gt;&#xA;&lt;h2&gt;5E Model of Instruction&lt;/h2&gt;&#xA;&lt;img alt=&#34;5E Model of Instruction&#34; alt=&#34;5E Model of Instruction&#34; border=&#34;0&#34; height=&#34;900&#34; width=&#34;1200&#34; loading=&#34;lazy&#34; src=&#34;https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpjBsNJgFyr1Vl3u-C121-GKY_wczwBR9Yx9KOrzIt2rDfn8oou3AqfHselWU4U3YiIg2vPpUa4t0r5E-NF7PSHSSLXE4RXh_ZAiZN4V2VSgdMtEpjuqLJis_1_HWg2WcplVSWa_P5UNdlrZCDCsNYsfBlW8DGm_7zdoRL5_I5CTg0gFIDx7AZUOm7P-P0/s1600/5e-model-instructional-design.webp&#34;/&gt;</description>
+      <category>5e</category>
+      <category>instructional model</category>
+      <media:content url="http://localhost:1313/images/5e-model-instructional-design.webp" medium="image" />
+    </item>
+  </channel>
+</rss>

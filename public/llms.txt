@@ -1,0 +1,15 @@
+# Pedagogy Notes
+
+> A minimalist, grid-based magazine theme for Hugo.
+
+
+- [About](http://localhost:1313/about/): PedagogyNotes.Com is a website with notes on pedagogical theories and praxis from around the world. PedagogyNotes.com is a reflective space for aspirants and educators to explore educational theory and share effective practices.
+
+
+## Posts
+
+- [DEAR - Drop Everything and Read](http://localhost:1313/posts/dear-drop-everything-and-read/): In the age of disruption, attention economy, and digital spam bombardment, reading offers therapy for the mental health of young learners.
+- [Using Phone as Document Camera in Linux](http://localhost:1313/posts/phone-as-document-camera-linux/): We can use DroidCam in Android phone, DroidCam Client in PC with Linux, an HDMI cable, and a larger screen for simultaneous display of our work.
+- [5E Model of Instruction](http://localhost:1313/posts/5e-model-of-instruction/): Based on the principles of Inquiry-based learning, 5E Model of Instruction has been lauded all over the world. The gradual and spontaneous transition of learning from engagement and exploration, through explanation and elaboration, to evaluation should be planned meticulously for sustained learning. 5E Model of Instruction
+- [6 Facets of Understanding](http://localhost:1313/posts/6-facets-of-understanding/): 6 Facets of Understanding is a framework of non-hierarchical scopes that are suggested by Grant Wiggins and Jay McTighe as criteria of understanding. These facets can both be used in designing the learning activities and developing performance-based assessments: Interpretation Explanation Application Perspective Self-knowledge Empathy 6 Facets of Understanding Assessment Ideas Using 6 Facets Understanding is quite a wider phenomenon than just knowledge acquisition. Hence, considering Assessment as Learning, teachers can use 6 Facets of Understanding in designing the assessment of lessons they facilitate.
+- [Bloom's Taxonomy](http://localhost:1313/posts/blooms-taxonomy/): Benjamin Bloom’s proposition of heirarchical educational objectives (popularly known as Bloom’s taxonomy), especially focused on the cognitive domain, has been widely used in the curricular development and instructional designs across the world. The pyramidical illustration of his model (published in 1956) speaks for itself. The original model has been imagined as a pyramid that has six main divisions- one sitting atop another. From the bottom to the top, the educational objectives were categorized as: knowledge, comprehension, application, analysis, synthesis, and evaluation.

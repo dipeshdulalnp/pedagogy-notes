@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Learning Objectives · Pedagogy Notes</title>
+    <link>http://localhost:1313/tags/learning-objectives/</link>
+    <description>A minimalist, grid-based magazine theme for Hugo.</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <copyright>© 2026 Dipesh Dulal</copyright>
+    <lastBuildDate>Tue, 06 Oct 2026 09:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/learning-objectives/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bloom&#39;s Taxonomy</title>
+      <link>http://localhost:1313/posts/blooms-taxonomy/</link>
+      <pubDate>Tue, 06 Oct 2026 09:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/blooms-taxonomy/</guid>
+      <description>&lt;p&gt;Benjamin Bloom’s proposition of heirarchical educational objectives (popularly known as Bloom’s taxonomy), especially focused on the cognitive domain, has been widely used in the curricular development and instructional designs across the world.&lt;/p&gt;&#xA;&lt;p&gt;The pyramidical illustration of his model (published in 1956) speaks for itself. The original model has been imagined as a pyramid that has six main divisions- one sitting atop another. From the bottom to the top, the educational objectives were categorized as: knowledge, comprehension, application, analysis, synthesis, and evaluation.&lt;/p&gt;</description>
+      <category>featured</category>
+      <category>learning objectives</category>
+      <media:content url="http://localhost:1313/images/blooms-taxonomy.webp" medium="image" />
+    </item>
+  </channel>
+</rss>
