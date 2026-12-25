@@ -2,84 +2,84 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>Tags · Pedagogy Notes</title>
-    <link>http://localhost:1313/tags/</link>
+    <link>https://www.pedagogynotes.com/tags/</link>
     <description>A minimalist, grid-based magazine theme for Hugo.</description>
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>© 2026 Dipesh Dulal</copyright>
     <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://www.pedagogynotes.com/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Dear</title>
-      <link>http://localhost:1313/tags/dear/</link>
+      <link>https://www.pedagogynotes.com/tags/dear/</link>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/dear/</guid>
+      <guid>https://www.pedagogynotes.com/tags/dear/</guid>
       <description></description>
-      <media:content url="http://localhost:1313/images/city.jpg" medium="image" />
+      <media:content url="https://www.pedagogynotes.com/images/city.jpg" medium="image" />
     </item>
     <item>
       <title>Featured</title>
-      <link>http://localhost:1313/tags/featured/</link>
+      <link>https://www.pedagogynotes.com/tags/featured/</link>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/featured/</guid>
+      <guid>https://www.pedagogynotes.com/tags/featured/</guid>
       <description></description>
-      <media:content url="http://localhost:1313/images/city.jpg" medium="image" />
+      <media:content url="https://www.pedagogynotes.com/images/city.jpg" medium="image" />
     </item>
     <item>
       <title>Reading</title>
-      <link>http://localhost:1313/tags/reading/</link>
+      <link>https://www.pedagogynotes.com/tags/reading/</link>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/reading/</guid>
+      <guid>https://www.pedagogynotes.com/tags/reading/</guid>
       <description></description>
-      <media:content url="http://localhost:1313/images/city.jpg" medium="image" />
+      <media:content url="https://www.pedagogynotes.com/images/city.jpg" medium="image" />
     </item>
     <item>
       <title>Document Camera</title>
-      <link>http://localhost:1313/tags/document-camera/</link>
+      <link>https://www.pedagogynotes.com/tags/document-camera/</link>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/document-camera/</guid>
+      <guid>https://www.pedagogynotes.com/tags/document-camera/</guid>
       <description></description>
-      <media:content url="http://localhost:1313/images/city.jpg" medium="image" />
+      <media:content url="https://www.pedagogynotes.com/images/city.jpg" medium="image" />
     </item>
     <item>
       <title>DroidCam</title>
-      <link>http://localhost:1313/tags/droidcam/</link>
+      <link>https://www.pedagogynotes.com/tags/droidcam/</link>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/droidcam/</guid>
+      <guid>https://www.pedagogynotes.com/tags/droidcam/</guid>
       <description></description>
-      <media:content url="http://localhost:1313/images/city.jpg" medium="image" />
+      <media:content url="https://www.pedagogynotes.com/images/city.jpg" medium="image" />
     </item>
     <item>
       <title>5e</title>
-      <link>http://localhost:1313/tags/5e/</link>
+      <link>https://www.pedagogynotes.com/tags/5e/</link>
       <pubDate>Mon, 26 Oct 2026 09:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/5e/</guid>
+      <guid>https://www.pedagogynotes.com/tags/5e/</guid>
       <description></description>
-      <media:content url="http://localhost:1313/images/city.jpg" medium="image" />
+      <media:content url="https://www.pedagogynotes.com/images/city.jpg" medium="image" />
     </item>
     <item>
       <title>Instructional Model</title>
-      <link>http://localhost:1313/tags/instructional-model/</link>
+      <link>https://www.pedagogynotes.com/tags/instructional-model/</link>
       <pubDate>Mon, 26 Oct 2026 09:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/instructional-model/</guid>
+      <guid>https://www.pedagogynotes.com/tags/instructional-model/</guid>
       <description></description>
-      <media:content url="http://localhost:1313/images/city.jpg" medium="image" />
+      <media:content url="https://www.pedagogynotes.com/images/city.jpg" medium="image" />
     </item>
     <item>
       <title>Learning Objectives</title>
-      <link>http://localhost:1313/tags/learning-objectives/</link>
+      <link>https://www.pedagogynotes.com/tags/learning-objectives/</link>
       <pubDate>Tue, 06 Oct 2026 09:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/learning-objectives/</guid>
+      <guid>https://www.pedagogynotes.com/tags/learning-objectives/</guid>
       <description></description>
-      <media:content url="http://localhost:1313/images/city.jpg" medium="image" />
+      <media:content url="https://www.pedagogynotes.com/images/city.jpg" medium="image" />
     </item>
     <item>
       <title>Understanding</title>
-      <link>http://localhost:1313/tags/understanding/</link>
+      <link>https://www.pedagogynotes.com/tags/understanding/</link>
       <pubDate>Tue, 06 Oct 2026 09:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/understanding/</guid>
+      <guid>https://www.pedagogynotes.com/tags/understanding/</guid>
       <description></description>
-      <media:content url="http://localhost:1313/images/city.jpg" medium="image" />
+      <media:content url="https://www.pedagogynotes.com/images/city.jpg" medium="image" />
     </item>
   </channel>
 </rss>

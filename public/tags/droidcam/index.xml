@@ -2,22 +2,22 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>DroidCam · Pedagogy Notes</title>
-    <link>http://localhost:1313/tags/droidcam/</link>
+    <link>https://www.pedagogynotes.com/tags/droidcam/</link>
     <description>A minimalist, grid-based magazine theme for Hugo.</description>
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>© 2026 Dipesh Dulal</copyright>
     <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/droidcam/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://www.pedagogynotes.com/tags/droidcam/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Using Phone as Document Camera in Linux</title>
-      <link>http://localhost:1313/posts/phone-as-document-camera-linux/</link>
+      <link>https://www.pedagogynotes.com/posts/phone-as-document-camera-linux/</link>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/phone-as-document-camera-linux/</guid>
+      <guid>https://www.pedagogynotes.com/posts/phone-as-document-camera-linux/</guid>
       <description>We can use DroidCam in Android phone, DroidCam Client in PC with Linux, an HDMI cable, and a larger screen for simultaneous display of our work.</description>
       <category>document camera</category>
       <category>DroidCam</category>
-      <media:content url="http://localhost:1313/images/logo.png" medium="image" />
+      <media:content url="https://www.pedagogynotes.com/images/logo.png" medium="image" />
     </item>
   </channel>
 </rss>

@@ -2,36 +2,36 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>Categories · Pedagogy Notes</title>
-    <link>http://localhost:1313/categories/</link>
+    <link>https://www.pedagogynotes.com/categories/</link>
     <description>A minimalist, grid-based magazine theme for Hugo.</description>
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>© 2026 Dipesh Dulal</copyright>
     <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://www.pedagogynotes.com/categories/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Praxis</title>
-      <link>http://localhost:1313/categories/praxis/</link>
+      <link>https://www.pedagogynotes.com/categories/praxis/</link>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/categories/praxis/</guid>
+      <guid>https://www.pedagogynotes.com/categories/praxis/</guid>
       <description></description>
-      <media:content url="http://localhost:1313/images/city.jpg" medium="image" />
+      <media:content url="https://www.pedagogynotes.com/images/city.jpg" medium="image" />
     </item>
     <item>
       <title>EdTech</title>
-      <link>http://localhost:1313/categories/edtech/</link>
+      <link>https://www.pedagogynotes.com/categories/edtech/</link>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/categories/edtech/</guid>
+      <guid>https://www.pedagogynotes.com/categories/edtech/</guid>
       <description></description>
-      <media:content url="http://localhost:1313/images/city.jpg" medium="image" />
+      <media:content url="https://www.pedagogynotes.com/images/city.jpg" medium="image" />
     </item>
     <item>
       <title>Theory</title>
-      <link>http://localhost:1313/categories/theory/</link>
+      <link>https://www.pedagogynotes.com/categories/theory/</link>
       <pubDate>Tue, 06 Oct 2026 09:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/categories/theory/</guid>
+      <guid>https://www.pedagogynotes.com/categories/theory/</guid>
       <description></description>
-      <media:content url="http://localhost:1313/images/city.jpg" medium="image" />
+      <media:content url="https://www.pedagogynotes.com/images/city.jpg" medium="image" />
     </item>
   </channel>
 </rss>

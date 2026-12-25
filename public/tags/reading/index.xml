@@ -2,23 +2,23 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>Reading · Pedagogy Notes</title>
-    <link>http://localhost:1313/tags/reading/</link>
+    <link>https://www.pedagogynotes.com/tags/reading/</link>
     <description>A minimalist, grid-based magazine theme for Hugo.</description>
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>© 2026 Dipesh Dulal</copyright>
     <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/reading/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://www.pedagogynotes.com/tags/reading/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>DEAR - Drop Everything and Read</title>
-      <link>http://localhost:1313/posts/dear-drop-everything-and-read/</link>
+      <link>https://www.pedagogynotes.com/posts/dear-drop-everything-and-read/</link>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/dear-drop-everything-and-read/</guid>
+      <guid>https://www.pedagogynotes.com/posts/dear-drop-everything-and-read/</guid>
       <description>In the age of disruption, attention economy, and digital spam bombardment, reading offers therapy for the mental health of young learners.</description>
       <category>dear</category>
       <category>reading</category>
       <category>featured</category>
-      <media:content url="http://localhost:1313/images/drop-everything-and-read.webp" medium="image" />
+      <media:content url="https://www.pedagogynotes.com/images/drop-everything-and-read.webp" medium="image" />
     </item>
   </channel>
 </rss>
