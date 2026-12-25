@@ -1,0 +1,4 @@
+[submodule "themes/hugo-theme-foliogrid"]
+	path = themes/hugo-theme-foliogrid
+	url = https://github.com/amyuki/hugo-theme-foliogrid.git
+	branch = main
