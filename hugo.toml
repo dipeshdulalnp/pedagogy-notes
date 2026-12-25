@@ -242,3 +242,10 @@ enableRobotsTXT = true
     title = "Culture"
     categories = ["culture"]
     url = "/categories/culture/"
+
+[redirects]
+  "/2026/10/5e-model-of-instruction.html" = "/posts/5e-model-of-instruction/"
+  "/2026/10/6-facets-of-understanding.html" = "/posts/6-facets-of-understanding/"
+  "/2026/10/blooms-taxonomy.html" = "/posts/blooms-taxonomy/"
+  "/2025/12/dear-drop-everything-and-read.html" = "/posts/dear-drop-everything-and-read/"
+  "/2026/12/droidcam-in-linux.html" = "/posts/phone-as-document-camera-linux/"
