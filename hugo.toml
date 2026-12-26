@@ -117,8 +117,8 @@ enableRobotsTXT = true
   [params.author]
     name = "Dipesh Dulal"
     image = "/images/profile.jpg"
-    headline = "Writer & Photographer"
-    bio = "Stories about places, food and the things we make."
+    headline = "Editor"
+    bio = "an idea can change"
     links = [{ instagram = "https://instagram.com/" }, { github = "https://github.com/" }, { rss = "/index.xml" }]
 
   [params.header]
@@ -129,7 +129,7 @@ enableRobotsTXT = true
     heroStyle = "background"
     showBreadcrumbs = true
     showDateUpdated = true
-    showReadingProgress = true
+    showReadingProgress = false
     showRelatedContent = true
     showTaxonomies = true
     showZenMode = true
@@ -169,6 +169,7 @@ enableRobotsTXT = true
         ratio = "none"
         title = "More Praxis"
         header = "minimal aligned"
+        url = "/categories/praxis/"
       [[params.homepage.sections.side]]
         type = "list"
         posts = 5
@@ -223,12 +224,8 @@ enableRobotsTXT = true
   [params.sidebar]
     position = "right"
     [[params.sidebar.widgets]]
-      type = "about"
-    [[params.sidebar.widgets]]
       type = "terms"
       taxonomy = "categories"
-    [[params.sidebar.widgets]]
-      type = "tag-cloud"
 
   [[params.footer.columns]]
     title = "EdTech"
@@ -242,10 +239,3 @@ enableRobotsTXT = true
     title = "Culture"
     categories = ["culture"]
     url = "/categories/culture/"
-
-[redirects]
-  "/2026/10/5e-model-of-instruction.html" = "/posts/5e-model-of-instruction/"
-  "/2026/10/6-facets-of-understanding.html" = "/posts/6-facets-of-understanding/"
-  "/2026/10/blooms-taxonomy.html" = "/posts/blooms-taxonomy/"
-  "/2025/12/dear-drop-everything-and-read.html" = "/posts/dear-drop-everything-and-read/"
-  "/2026/12/droidcam-in-linux.html" = "/posts/phone-as-document-camera-linux/"

@@ -5,6 +5,7 @@ description = "We can use DroidCam in Android phone, DroidCam Client in PC with 
 categories = ["EdTech",]
 tags = ["document camera", "DroidCam",]
 featureimage = "/images/logo.png"
+aliases= ["/2026/12/droidcam-in-linux.html"]
 +++
 <p>Sometimes, children want to see the teacher's eye view of any handwritten work or drawing of some diagram.</p>
 

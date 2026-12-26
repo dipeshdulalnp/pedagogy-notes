@@ -4,6 +4,7 @@ date = 2026-10-06T09:00:00Z
 categories = ["Theory",]
 tags = ["featured", "understanding"]
 featureimage = "/images/6-facets-of-understanding.webp"
+aliases= ["/2026/10/6-facets-of-understanding.html"]
 +++
 
 <p><strong>6 Facets of Understanding</strong> is a framework of non-hierarchical scopes that are suggested by Grant Wiggins and Jay McTighe as criteria of understanding.</p>

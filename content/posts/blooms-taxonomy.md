@@ -4,6 +4,7 @@ date = 2026-10-06T09:00:00Z
 categories = ["Theory",]
 tags = ["featured", "learning objectives"]
 featureimage = "/images/blooms-taxonomy.webp"
+aliases= ["/2026/10/blooms-taxonomy.html"]
 +++
 
 <p>Benjamin Bloom’s proposition of heirarchical educational objectives (popularly known as Bloom’s taxonomy), especially focused on the cognitive domain, has been widely used in the curricular development and instructional designs across the world.</p>

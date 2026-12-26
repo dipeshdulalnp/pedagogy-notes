@@ -5,6 +5,7 @@ description = "In the age of disruption, attention economy, and digital spam bom
 categories = ["Praxis",]
 tags = ["dear", "reading", "featured"]
 featureimage = "/images/drop-everything-and-read.webp"
+aliases= ["/2025/12/dear-drop-everything-and-read.html"]
 +++
 
 <p class='box'>All the teachers knew that something really promising comes through this school trainer. I first got to know about the term DEAR – Drop Everything and Read in one of our school’s TPD (teacher professional development) sessions. The trainer introduced the idea of DEAR as something which makes the whole school community literally drop everything and read the book that they would genuinely enjoy reading. Since then, I have committed myself to reading books, just to fight the digital spam to which even I might be addicted.</p>
